@@ -1,5 +1,5 @@
-`local_ezxlate` is a Moodle local plugin providing a secure API to extract and update textual content stored in Moodle: courses, sections, activities, tags, questions.
+local_ezxlate is a Moodle local plugin providing a secure API to extract and update textual content stored in Moodle, including courses, sections, activities, tags, and questions.
 
-The plugin is designed for integration with external translation pipelines or automated content processing tools.
+Developed for EzGlobe, the plugin enables seamless multilingual translation workflows by integrating with external translation pipelines or automated content-processing tools.
 
 This Wiki provides the documentation to install, configure and use this plugin.
