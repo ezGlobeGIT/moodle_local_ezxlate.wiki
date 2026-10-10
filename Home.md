@@ -4,4 +4,4 @@ Developed for EzGlobe, the plugin enables seamless multilingual translation work
 
 This Wiki provides the documentation to install, configure and use this plugin.
 
-This documentation is for version 1.1.
+**This documentation is for version 1.1**.
